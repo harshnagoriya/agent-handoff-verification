@@ -2,11 +2,12 @@
 
 [![Verify research artifacts](https://github.com/harshnagoriya/agent-handoff-verification/actions/workflows/verify.yml/badge.svg)](https://github.com/harshnagoriya/agent-handoff-verification/actions/workflows/verify.yml)
 
-[**Read the author manuscript (PDF)**](paper/handoff.pdf) · [Paper citation](paper/citation.bib) · [Research page](https://harshnagoriya.dev/research.html#handoff)
+[**Read the author manuscript (PDF)**](paper/handoff.pdf) · [Paper citation](paper/citation.bib) · [Research page](https://harshnagoriya.dev/research/handoff/)
 
 *Handoff Correctness in LLM Multi-Agent Systems: Contracts, Authority, and Recovery*  
 Sushma Chowdary Mallampati and Harsh Sanjaykumar Nagoriya  
-International Journal of Engineering and Future Technology · In press
+International Journal of Engineering and Future Technology · Vol. 23 · Published December 2026 · ISSN 2455-6432  
+Repository DOI: [10.5281/zenodo.25222299](https://doi.org/10.5281/zenodo.25222299)
 
 The public manuscript omits the authors’ postal addresses. The survey motivates this companion implementation. The simulation and CSV results were created separately after acceptance.
 
